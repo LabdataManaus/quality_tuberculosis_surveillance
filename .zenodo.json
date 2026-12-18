@@ -1,0 +1,26 @@
+
+{
+  "title": "Quality of tuberculosis surveillance: a descriptive study of notification records in Amazonas, Brazil, from 2007 to 2021 (analysis scripts)",
+  "description": "R scripts used to evaluate the quality of tuberculosis surveillance in the state of Amazonas, Brazil, from 2007 to 2021. The analysis includes completeness, consistency, duplication, representativeness, and timeliness of tuberculosis notification records from the Brazilian Notifiable Diseases Information System (SINAN). This repository supports methodological transparency and scientific reproducibility.",
+  "creators": [
+    {
+      "name": "Moreira, Sandro Figueira",
+      "affiliation": "Instituto Leônidas & Maria Deane, Fundação Oswaldo Cruz (ILMD/Fiocruz Amazônia)"
+    }
+  ],
+  "keywords": [
+    "Tuberculosis",
+    "Epidemiological Surveillance",
+    "Data Quality",
+    "SINAN",
+    "Public Health",
+    "Health Information Systems",
+    "Amazonas",
+    "Brazil",
+    "R"
+  ],
+  "license": "mit",
+  "upload_type": "software",
+  "access_right": "open",
+  "version": "1.0.0"
+}
